@@ -16,7 +16,6 @@ const EN = [
   { q: "Where is my project saved?", a: "In your browser, automatically. It comes back when you reopen the page on the same device and browser. To move it to another device or keep a copy, use Export project (.zip) and Open project…." },
   { q: "Which files can I export?", a: `The project as a zip (settings and one WAV per track), the mix as WAV or MP3 (${KBPS.join(" / ")} kbps), each track as WAV, and the backing as a MIDI file with tempo and chord names.` },
   { q: "Can I use the backing in my own songs?", a: "Yes. The patterns and sounds are made by the app, and you may use the backing you make in your own songs and demos." },
-  { q: "Does it work offline?", a: "Yes, after the first visit: the app is saved in the browser. MP3 export needs a connection the first time it is used." },
 ];
 const JA = [
   { q: "無料ですか？", a: "はい。無料で、登録・アカウント・広告はありません。" },
@@ -32,7 +31,6 @@ const JA = [
   { q: "プロジェクトはどこに保存されますか？", a: "ブラウザの中に自動で保存され、同じ端末・同じブラウザで開き直すと続きから使えます。別の端末に移したり控えを残したりするには、「書き出し（.zip）」と「読み込み…」を使ってください。" },
   { q: "どんなファイルを書き出せますか？", a: `プロジェクト（設定とトラックごとの WAV を入れた zip）、ミックス（WAV か MP3、${KBPS.join("・")} kbps）、トラックごとの WAV、伴奏の MIDI（テンポ・コード名入り）です。` },
   { q: "作った伴奏を自分の曲に使ってもいいですか？", a: "はい。パターンと音はアプリが作るもので、作った伴奏はご自身の曲やデモに使えます。" },
-  { q: "オフラインで使えますか？", a: "はい。一度開いたあとは、アプリがブラウザに保存されます。MP3 の書き出しだけは、初めて使うときに通信が必要です。" },
 ];
 const dl = (items) => `<dl class="faq">\n${items.map(({ q, a }) => `  <dt>${q}</dt>\n  <dd>${a.startsWith("<p>") ? a : `<p>${a}</p>`}</dd>`).join("\n")}\n</dl>`;
 
