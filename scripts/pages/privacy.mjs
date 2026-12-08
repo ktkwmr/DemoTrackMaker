@@ -39,7 +39,7 @@ export default {
 <ul>
   <li><b>Your project:</b> the project name, tempo, chords, backing settings and edits, effects, and the audio of each track (IndexedDB), so you can continue after reloading.</li>
   <li><b>The last mixdown format:</b> WAV or MP3 and the MP3 quality (localStorage).</li>
-  <li><b>App files:</b> the pages and files of this site, and the MP3 encoder once it has been used, so the app works offline (Cache Storage).</li>
+  <li><b>App files:</b> the pages and files of this site, and the MP3 encoder once it has been used, so the app opens quickly (Cache Storage).</li>
 </ul>
 <p>To delete your project, use “Clear all” in the app. To delete everything, clear this site's data (site data and storage for ktkwmr.com) in your browser settings. If you want to keep a project, export it as a zip file first.</p>
 
@@ -117,7 +117,7 @@ export default {
 <ul>
   <li><b>プロジェクト：</b>再読み込みしても続きができるよう、プロジェクト名・テンポ・コード・伴奏の設定と編集・エフェクト・各トラックの音声を保存します（IndexedDB）。</li>
   <li><b>前回のミックスダウンの形式：</b>WAV か MP3 か、MP3 の音質（localStorage）。</li>
-  <li><b>アプリのファイル：</b>オフラインでも使えるよう、本サイトのページやファイルと、一度使った MP3 変換の部品を保存します（Cache Storage）。</li>
+  <li><b>アプリのファイル：</b>すぐに開けるよう、本サイトのページやファイルと、一度使った MP3 変換の部品を保存します（Cache Storage）。</li>
 </ul>
 <p>プロジェクトを消すには、アプリの「すべてクリア」を使ってください。すべて消すには、ブラウザの設定でこのサイト（ktkwmr.com）のデータ（サイトデータ・ストレージ）を削除してください。残しておきたいプロジェクトは、先に zip に書き出してください。</p>
 
