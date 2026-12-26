@@ -39,6 +39,7 @@ ${rows}
 
 export default {
   slug: "backing-patterns",
+  modified: "2026-11-02",
   en: {
     title: "Backing Track Patterns by Genre: Bass, Piano and Drums for Rock, Pop, Ballad, Funk, Jazz",
     heading: "Choosing backing patterns by genre",

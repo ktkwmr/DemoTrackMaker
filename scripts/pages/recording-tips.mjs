@@ -1,6 +1,7 @@
 // Recording vocals and guitar at home (general knowledge + how it applies in the app)
 export default {
   slug: "recording-tips",
+  modified: "2026-11-02",
   en: {
     title: "Recording Vocals and Guitar at Home: Tips for Clean Takes on a Phone or Computer",
     heading: "Recording vocals and guitar at home",

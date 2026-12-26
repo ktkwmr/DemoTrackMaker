@@ -3,6 +3,7 @@ import { MAX_TRACKS, MAX_KEY, KEY_LABEL } from "./app.mjs";
 
 export default {
   slug: "make-a-demo",
+  modified: "2026-11-02",
   en: {
     title: "How to Make a Song Demo at Home: From Chords to a Finished Demo",
     heading: "How to make a song demo at home",
