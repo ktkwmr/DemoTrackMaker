@@ -57,3 +57,5 @@
 - 利用状況の計測（Cloudflare Zaraz → GA4、同意バナーで同意した人だけ。ベースライン §17）: `usage-events.js`（ベースラインの雛形のコピー。タップ `dtm_tap`・設定の変更 `dtm_change`・滞在時間 `dtm_engaged`）と、主な機能の `track()`（`index.html` の `play()`・`pause()`・`startRecording()`・`stopRecording()`・`exportFile()`（書き出しはすべてここを通る）・`importProjectFile()`・音声ファイルの読み込み・`bounceBacking()`）。プロジェクト名・トラック名・ファイル名・入力したコード・録音した音は送らない（数・長さ・種類・結果だけ）。イベントを足したら `docs/analytics.md` の表と GA4 のカスタム定義、送る内容を変えたらプライバシーの説明も直す。
 - 外部ホストを足したら public/_headers の CSP と、プライバシーの説明（ポリシー・アプリ内・README）を同じ PR で直す。
 - 作業はブランチ → PR → Cloudflare のプレビュービルド確認 → squash マージ。
+- 運営者情報とプライバシーポリシーは全アプリ共通の 1 ページ（`ktkwmr/ktkwmr.com` の `/about/`・`/privacy/`。2026-12-26 に統合）。このアプリの分は `/privacy/#demotrackmaker` に出る。`/demotrackmaker/about/`・`/demotrackmaker/privacy/` は `public/_redirects` で転送する。
+- 記事の内容を変えたら、そのページの `modified`（`scripts/pages/<slug>.mjs`）も直す。見出しの下の更新日、JSON-LD、sitemap の `lastmod` に出る。

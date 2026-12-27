@@ -34,7 +34,7 @@ Audio is processed only on your device. Nothing is sent to a server. Page views 
 
 Only if you choose “Accept all” in the cookie banner, Google Analytics (through Cloudflare Zaraz, sent from Cloudflare's servers with a shortened IP address) records how the app is used: pages viewed and for how long, buttons tapped and settings changed, playing and recording time, and the kinds of files exported or imported. Names, chords, and your recordings are never sent. Change your choice from “Cookie settings” at the bottom of the page. See [docs/analytics.md](docs/analytics.md). / Cookie のバナーで「すべて同意」を選んだ場合に限り、Google アナリティクス（Cloudflare Zaraz 経由。Cloudflare のサーバーから IP アドレスの末尾を削って送信）でアプリの使われ方（見たページと時間、押したボタンと変えた設定、再生・録音の時間、書き出し・読み込んだファイルの種類）を記録します。名前・コード・録音した音は送りません。選択はページ下の「Cookie の設定」から変えられます。
 
-Full policy / 詳細: https://ktkwmr.com/demotrackmaker/privacy/
+Full policy / 詳細: https://ktkwmr.com/privacy/#demotrackmaker
 
 ## Structure / 構成
 ```
@@ -43,7 +43,7 @@ public/
   demotrackmaker/
     index.html                       # the app (HTML/CSS/JS in one file, English + Japanese text) — edit this
     ja/index.html                    # generated (Japanese page)
-    <article>/index.html, ja/<article>/index.html, sitemap.xml   # generated (guides, privacy, about)
+    <article>/index.html, ja/<article>/index.html, sitemap.xml   # generated (guides)
     sw.js  manifest.json  icons/  og-image.png  images/guide/  THIRD_PARTY_LICENSES.md
 scripts/
   build-ja.mjs  build-pages.mjs  pages/*.mjs   # generators (articles are in scripts/pages/<slug>.mjs)

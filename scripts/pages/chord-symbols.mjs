@@ -48,6 +48,7 @@ ${KEYS.map((row) => `      <tr><th scope="row">${row[0]}</th>${row.map((c) => `<
 
 export default {
   slug: "chord-symbols",
+  modified: "2026-11-02",
   en: {
     title: "How to Read and Write Chord Symbols (C, Am7, Cmaj7, sus4, C/E) with Notes",
     heading: "How to read and write chord symbols",

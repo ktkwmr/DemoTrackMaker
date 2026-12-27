@@ -4,7 +4,7 @@ import { MAX_TRACKS, MAX_BARS, KBPS } from "./app.mjs";
 
 const EN = [
   { q: "Is Demo Track Maker free?", a: "Yes. It is free, with no sign-up, no account and no ads." },
-  { q: "Is my recording uploaded?", a: 'No. Recording, the backing and the mix all run in your browser. Nothing you record is sent anywhere. See the <a href="../privacy/">privacy policy</a>.' },
+  { q: "Is my recording uploaded?", a: 'No. Recording, the backing and the mix all run in your browser. Nothing you record is sent anywhere. See the <a href="/privacy/#demotrackmaker">privacy policy</a>.' },
   { q: "What is it for?", a: 'Sketching song demos, practice backing tracks and arrangement ideas. It is not a full recording studio or DAW; for detailed editing, export WAV or MIDI and continue in a DAW. See <a href="../make-a-demo/">how to make a song demo at home</a>.' },
   { q: "Which chords can I type?", a: 'Major, minor, 7th, maj7, m7, m7b5, dim, dim7, aug, sus2, sus4, 6, m6, add9, 9, 11, 13, tensions such as 7(b9) and slash chords such as C/E. A box turns red if the name is not understood. See <a href="../chord-symbols/">chord symbols</a>.' },
   { q: "How many bars and tracks can I use?", a: `Up to ${MAX_BARS} bars of chords and ${MAX_TRACKS} audio tracks, plus the bass, piano and drum parts.` },
@@ -19,7 +19,7 @@ const EN = [
 ];
 const JA = [
   { q: "無料ですか？", a: "はい。無料で、登録・アカウント・広告はありません。" },
-  { q: "録音した音はアップロードされますか？", a: '<p>いいえ。録音・伴奏・ミックスはすべてブラウザの中で行い、録った音をどこにも送りません。<a href="../privacy/">プライバシーポリシー</a>もご覧ください。</p>' },
+  { q: "録音した音はアップロードされますか？", a: '<p>いいえ。録音・伴奏・ミックスはすべてブラウザの中で行い、録った音をどこにも送りません。<a href="/ja/privacy/#demotrackmaker">プライバシーポリシー</a>もご覧ください。</p>' },
   { q: "何のためのアプリですか？", a: '曲のデモ、練習用の伴奏、アレンジのアイデアを手早く形にするための道具です。録音スタジオや DAW の代わりではありません。細かい編集は WAV や MIDI に書き出して DAW で続けてください。<a href="../make-a-demo/">デモ音源の作り方</a>もご覧ください。' },
   { q: "どんなコードを入力できますか？", a: 'メジャー・マイナー・7th・maj7・m7・m7b5・dim・dim7・aug・sus2・sus4・6・m6・add9・9・11・13、7(b9) のようなテンション、C/E のような分数コード。読めない名前のマスは赤くなります。<a href="../chord-symbols/">コードネームの読み方</a>もご覧ください。' },
   { q: "小節とトラックはいくつまで使えますか？", a: `コードは最大 ${MAX_BARS} 小節、音声トラックは最大 ${MAX_TRACKS} 本です。このほかにベース・ピアノ・ドラムのパートがあります。` },
@@ -36,6 +36,7 @@ const dl = (items) => `<dl class="faq">\n${items.map(({ q, a }) => `  <dt>${q}</
 
 export default {
   slug: "faq",
+  modified: "2026-12-08",
   faq: true,
   en: {
     title: "Demo Track Maker FAQ: Chords, Recording, Latency, Phones and Export",

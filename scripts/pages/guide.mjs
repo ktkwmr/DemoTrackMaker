@@ -6,6 +6,7 @@ const names = (list, lang) => list.map((x) => x[lang]).join(lang === "ja" ? "・
 
 export default {
   slug: "guide",
+  modified: "2026-11-03",
   en: {
     title: "How to Use Demo Track Maker: Chords to Backing Track, Then Record on Top",
     heading: "How to use Demo Track Maker",
